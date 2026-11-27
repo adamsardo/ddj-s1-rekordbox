@@ -1,0 +1,76 @@
+@file,1,PIONEER DDJ-S1
+PlayPause,,Button,,900B,910B,,,,900B,910B,,,Fast;,Play/Pause
+PlayPause,,Button,,9047,9147,,,,9047,9147,,,Fast;,Shift + Play/Pause
+Cue,,Button,,900C,910C,,,,900C,910C,,,Fast;,Cue
+JumpToTrackStart,,Button,,9048,9148,,,,,,,,Fast;,Shift + Cue
+Sync,,Button,,901B,911B,,,,901B,911B,,,,Sync
+Master,,Button,,9057,9157,,,,9057,9157,,,,Shift + Sync: Master
+MasterTempo,,Button,,901A,911A,,,,901A,911A,,,,Master Tempo
+KeySync,,Button,,9056,9156,,,,9056,9156,,,,Shift + Master Tempo: Key Sync
+TempoRange,,Button,,9019,9119,,,,,,,,,Tempo Range
+TempoReset,,Button,,9055,9155,,,,,,,,,Shift + Tempo Range: Tempo Reset
+Vinyl,,Button,,9035,9135,,,,9035,9135,,,,Vinyl Mode On/Off
+Slip,,Button,,9040,9140,,,,9040,9140,,,,Slip
+SlipReverse,,Button,,9038,9138,,,,9038,9138,,,,Reverse / Censor
+Reverse,,Button,,906A,916A,,,,906A,916A,,,,Shift + Reverse
+Load,,Button,,903D,913D,,,,903D,913D,,,,Load
+InstDoubles,,Button,,906F,916F,,,,,,,,,Shift + Load: Instant Doubles
+LoopIn,,Button,,9010,9110,,,,9010,9110,,,Fast;,Loop In
+ReTrigger,,Button,,904C,914C,,,,904C,914C,,,Fast;,Shift + Loop In: Re-trigger
+LoopOut,,Button,,9011,9111,,,,9011,9111,,,Fast;,Loop Out
+LoopHalf,,Button,,904D,914D,,,,904D,914D,,,Fast;,Shift + Loop Out: Loop 1/2x
+ReloopExit,,Button,,9012,9112,,,,9012,9112,,,Fast;,Reloop/Exit
+LoopDouble,,Button,,904E,914E,,,,904E,914E,,,Fast;,Shift + Reloop/Exit: Loop 2x
+AutoLoop,,Button,,9014,9114,,,,,,,,,Press Auto Loop
+ActiveLoop,,Button,,9050,9150,,,,,,,,,Shift + press Auto Loop
+CallNext,,Button,,9015,9115,,,,,,,,,Loop Select: next memory cue/loop
+CallPrev,,Button,,9051,9151,,,,,,,,,Shift + Loop Select: prev memory cue/loop
+Memory,,Button,,902F,912F,,,,,,,,,REC MODE: store memory cue
+Delete,,Button,,9061,9161,,,,,,,,,Shift + REC MODE: delete memory cue
+TempoSlider,,KnobSliderHiRes,,B000,B100,,,,,,,,Fast;,Tempo fader (14-bit)
+TempoSlider,,KnobSliderHiRes,,B005,B105,,,,,,,,Fast;,Shift + tempo fader (14-bit)
+LoopHalfDouble,,Rotary,,B013,B113,,,,,,,,,Turn Auto Loop: loop length
+LoopMove,,Rotary,,B04F,B14F,,,,,,,,,Shift + turn Auto Loop: move loop
+NeedleSearch,,Value,,B003,B103,,,,,,,,Max=16383;,Needle Search ribbon
+VinylAdjustTouchRelease,,KnobSlider,,B004,B104,,,,,,,,,Touch/Release knob
+VinylAdjustBrake,,KnobSlider,,B009,B109,,,,,,,,,Shift + Touch/Release: Brake
+TempoUp,,Indicator,,,,,,,901C,911C,,,,Tempo Up LED
+TempoDown,,Indicator,,,,,,,901D,911D,,,,Tempo Down LED
+JogPlayPauseIndicatorShort,,JogIndicator,,,,,,,B039,B139,,,Min=1;Max=48;Priority=100;,Jog indicator ring LED (1..48)
+PAD1_HotCue,,Pad,,902A,912A,,,,902A,912A,,,Fast;,Hot Cue 1
+PAD1_HotCue+Shift,,Pad,,905C,915C,,,,905C,915C,,,Fast;,Shift + Hot Cue 1: delete
+PAD2_HotCue,,Pad,,902B,912B,,,,902B,912B,,,Fast;,Hot Cue 2
+PAD2_HotCue+Shift,,Pad,,905D,915D,,,,905D,915D,,,Fast;,Shift + Hot Cue 2: delete
+PAD3_HotCue,,Pad,,902C,912C,,,,902C,912C,,,Fast;,Hot Cue 3
+PAD3_HotCue+Shift,,Pad,,905E,915E,,,,905E,915E,,,Fast;,Shift + Hot Cue 3: delete
+PAD4_HotCue,,Pad,,902D,912D,,,,902D,912D,,,Fast;,Hot Cue 4
+PAD4_HotCue+Shift,,Pad,,905F,915F,,,,905F,915F,,,Fast;,Shift + Hot Cue 4: delete
+PAD5_HotCue,,Pad,,902E,912E,,,,902E,912E,,,Fast;,Hot Cue 5
+PAD5_HotCue+Shift,,Pad,,9060,9160,,,,9060,9160,,,Fast;,Shift + Hot Cue 5: delete
+CrossFader,,KnobSlider,B40A,,,,,,,,,,,Crossfader
+Gain,,KnobSlider,,B400,B401,,,,,,,,,Gain
+EQHigh,,KnobSlider,,B402,B403,,,,,,,,,EQHigh
+EQMid,,KnobSlider,,B404,B405,,,,,,,,,EQMid
+EQLow,,KnobSlider,,B406,B407,,,,,,,,,EQLow
+ChannelFader,,KnobSlider,,B408,B409,,,,,,,,,ChannelFader
+HeadphoneCue,,Button,,9454,9455,,,,9454,9455,,,,Headphone Cue
+ChannelLevel,,Indicator,,,,,,,B469,B46B,,,,Channel level meters
+Browse,,Rotary,B440,,,,,,,,,,,Library selector
+Forward,,Button,9441,,,,,,,,,,,Press library selector
+Back,,Button,9442,,,,,,,,,,,Back
+Area,,Button,9443,,,,,9443,,,,,,Area Move
+AddToTagList,,Button,9444,,,,,,,,,,,Load Prepare: add to Tag List
+RelatedTracks,,Button,9445,,,,,,,,,,,Crates: Related Tracks
+PanelForward,,Button,9446,,,,,,,,,,,Files: cycle panels
+SwitchActiveWindow,,Button,9447,,,,,,,,,,,Browse: toggle Browse View
+FxPanel,,Button,9448,,,,,,,,,,,Prepare: toggle FX panel
+FX1-1Select,,Rotary,B201,,,,,,,,,,,FX1 Select effect
+FX1BeatUpDown,,Rotary,B202,,,,,,,,,,,FX1 Parameter (beats)
+FX1-1,,KnobSlider,B203,,,,,,,,,,,FX1 Level/Depth
+FX1-1On,,Button,9240,,,,,9240,,,,,,FX1 On/Off
+FX1TapBeatWithLongPress,,Button,9241,,,,,,,,,,,FX1 Tap tempo
+FX2-1Select,,Rotary,B301,,,,,,,,,,,FX2 Select effect
+FX2BeatUpDown,,Rotary,B302,,,,,,,,,,,FX2 Parameter (beats)
+FX2-1,,KnobSlider,B303,,,,,,,,,,,FX2 Level/Depth
+FX2-1On,,Button,9340,,,,,9340,,,,,,FX2 On/Off
+FX2TapBeatWithLongPress,,Button,9341,,,,,,,,,,,FX2 Tap tempo

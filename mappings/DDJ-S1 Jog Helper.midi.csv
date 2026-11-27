@@ -1,0 +1,12 @@
+@file,1,DDJ-S1 Jog Helper
+PitchBendUp,,Button,,9071,9171,,,,,,,,,Jog CW -> Pitch Bend Up (nudge mode)
+PitchBendDown,,Button,,9072,9172,,,,,,,,,Jog CCW -> Pitch Bend Down (nudge mode)
+SearchFwd,,Button,,9073,9173,,,,,,,,,Shift + Jog CW -> Search Forward (nudge mode)
+SearchRev,,Button,,9074,9174,,,,,,,,,Shift + Jog CCW -> Search Reverse (nudge mode)
+FX1Assign.CH1,,Button,9210,,,,,,,,,,,FX1 CH Select -> Deck 1
+FX1Assign.CH2,,Button,9211,,,,,,,,,,,FX1 CH Select -> Deck 2
+FX1Assign.MASTER,,Button,9212,,,,,,,,,,,FX1 CH Select -> Master
+FX1Assign.MIC,,Button,9213,,,,,,,,,,,FX1 CH Select -> Mic/Aux
+FX2Assign.CH1,,Button,9310,,,,,,,,,,,FX2 CH Select -> Deck 1
+FX2Assign.CH2,,Button,9311,,,,,,,,,,,FX2 CH Select -> Deck 2
+FX2Assign.MASTER,,Button,9312,,,,,,,,,,,FX2 CH Select -> Master
